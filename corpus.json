@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/huanuco/acts",
+ "path": "peru/huanuco/acts",
+ "acts": 306,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Huánuco",
+ "name": "Huánuco",
+ "code": "PE-HUC",
+ "language": "es",
+ "coverage": "306 acts, 306 dated versions from 2009-05-09 to 2026-07-17; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-05-09",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Huánuco.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
