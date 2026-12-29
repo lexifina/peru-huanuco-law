@@ -1,7 +1,7 @@
 {
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-11",
-"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
 "paths": {
 "ordenanza-regional-001-2011-cr-grh": "ordenanza-regional/2011/001",
 "ordenanza-regional-001-2015-cr-grh": "ordenanza-regional/2015/001",
@@ -209,6 +209,7 @@
 "ordenanza-regional-060-2009-cr-grh": "ordenanza-regional/2009/060",
 "ordenanza-regional-060-2016-cr-grh": "ordenanza-regional/2016/060",
 "ordenanza-regional-060-2021-grh-cr": "ordenanza-regional/2021/060",
+"ordenanza-regional-060-2026-grh-cr": "ordenanza-regional/2026/060",
 "ordenanza-regional-061-2016-grhco": "ordenanza-regional/2016/061",
 "ordenanza-regional-061-2021-grh-cr": "ordenanza-regional/2021/061",
 "ordenanza-regional-062-2016-cr-grh": "ordenanza-regional/2016/062",
@@ -309,5 +310,20 @@
 "ordenanza-regional-104-2019-grhco": "ordenanza-regional/2019/104",
 "ordenanza-regional-105-2010-cr-grh": "ordenanza-regional/2010/105",
 "ordenanza-regional-106-2010-cr-grh": "ordenanza-regional/2010/106"
+},
+"place": [
+[
+"(ordenanza(?:-regional|-municipal)?|decreto-regional|decreto-de-alcaldia|acuerdo-regional)-(\\d+)-(1[6-9]\\d\\d|20[0-2]\\d)(?:-.*)?",
+"\\1/\\3/\\2"
+],
+{
+"id": "(ordenanza(?:-regional|-municipal)?|decreto-regional|decreto-de-alcaldia|acuerdo-regional)-(\\d+)(?:-.*)?",
+"trailers": {
+"Published": "(?P<year>\\d{4})-.*"
+},
+"to": "\\1/\\g<year>/\\2"
 }
+],
+"unplaced": "hold",
+"extended": "2026-12-29"
 }
